@@ -1,3 +1,4 @@
+> **安装包下载**：前往 [Releases 最新版本页面](https://github.com/whlaien-9298/bp-diary/releases/latest) 下载 APK 安装包。
 # 血压日记
 
 一个本地优先的 Android 血压记录应用：拍下血压计照片，自动识别高压、低压和心率，核对后保存，并查看趋势、周报和就诊报告。
