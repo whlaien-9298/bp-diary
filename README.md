@@ -6,16 +6,16 @@
 ## 应用截图
 
 ### 免责声明后界面
-![免责声明后界面](screenshots/after-disclaimer.png)
+<img src="screenshots/after-disclaimer.png" width="280" alt="免责声明后界面" />
 
 ### 撤销删除提示
-![撤销删除提示](screenshots/delete-snackbar.png)
+<img src="screenshots/delete-snackbar.png" width="280" alt="撤销删除提示" />
 
 ### 实际读数识别
-![实际读数识别](screenshots/real-ocr-7seg.png)
+<img src="screenshots/real-ocr-7seg.png" width="280" alt="实际读数识别" />
 
 ### 报告页面
-![报告页面](screenshots/report-page.png)
+<img src="screenshots/report-page.png" width="280" alt="报告页面" />
 
 ## 1.6.0 更新
 
