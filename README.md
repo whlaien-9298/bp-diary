@@ -5,10 +5,17 @@
 当前版本：**1.6.0**
 ## 应用截图
 
-| 免责声明后界面 | 撤销删除提示 |
-| :---: | :---: |
-| ![免责声明后界面](screenshots/after-disclaimer.png) | ![撤销删除提示](delete-snackbar.png) |
-| ![实际读数识别](real-ocr-7seg.png) | ![报告页面](report-page.png) |
+### 免责声明后界面
+![免责声明后界面](screenshots/after-disclaimer.png)
+
+### 撤销删除提示
+![撤销删除提示](screenshots/delete-snackbar.png)
+
+### 实际读数识别
+![实际读数识别](screenshots/real-ocr-7seg.png)
+
+### 报告页面
+![报告页面](screenshots/report-page.png)
 
 ## 1.6.0 更新
 
