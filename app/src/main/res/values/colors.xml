@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ink">#172322</color>
+    <color name="ink_secondary">#5D6C6A</color>
+    <color name="ink_tertiary">#85918F</color>
+    <color name="paper">#F7F4EE</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_soft">#F1ECE3</color>
+    <color name="primary">#0D5C63</color>
+    <color name="primary_dark">#073F45</color>
+    <color name="primary_container">#D9ECE9</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="accent">#C6553F</color>
+    <color name="icon_red">#D93B3B</color>
+    <color name="accent_container">#FBE4DE</color>
+    <color name="systolic">#C6553F</color>
+    <color name="diastolic">#21777D</color>
+    <color name="pulse">#AD771F</color>
+    <color name="success">#2E7D5B</color>
+    <color name="success_container">#DDF0E5</color>
+    <color name="warning">#9A6A17</color>
+    <color name="warning_container">#F8EBCF</color>
+    <color name="danger">#B3261E</color>
+    <color name="danger_container">#F9DEDC</color>
+    <color name="divider">#E8E1D6</color>
+    <color name="hero_start">#0E6067</color>
+    <color name="hero_end">#073E44</color>
+    <color name="hero_text">#F3FBF9</color>
+    <color name="hero_text_secondary">#B9D8D4</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="white_12">#1FFFFFFF</color>
+    <color name="white_16">#29FFFFFF</color>
+    <color name="white_24">#3DFFFFFF</color>
+    <color name="black_04">#0A000000</color>
+    <color name="black_08">#14000000</color>
+    <color name="scrim">#66000000</color>
+</resources>
