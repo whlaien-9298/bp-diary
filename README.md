@@ -2,7 +2,13 @@
 
 一个本地优先的 Android 血压记录应用：拍下血压计照片，自动识别高压、低压和心率，核对后保存，并查看趋势、周报和就诊报告。
 
-当前版本：**1.5.0**
+当前版本：**1.6.0**
+
+## 1.6.0 更新
+
+- **全新应用图标**：白色背景 + 红色爱心 + 白色心电波形
+- 自适应图标（圆形/方形启动器）、Android 13 单色主题图标和启动页同步更新
+- 保持原有数据、签名和功能不变
 
 ## 1.5.0 新增
 
@@ -115,9 +121,9 @@
 
 要求 Android 8.0（API 26）或更高版本。
 
-APK 位于 `dist/BP-Diary-v1.5.0.apk`。传到手机后点击安装；首次安装需要在系统设置中允许对应的文件管理器或浏览器“安装未知应用”。
+APK 位于 `dist/BP-Diary-v1.6.0.apk`。传到手机后点击安装；首次安装需要在系统设置中允许对应的文件管理器或浏览器“安装未知应用”。
 
-应用包名：`com.bpdiary.app`。从 1.0 / 1.1 / 1.2 / 1.3 / 1.4 覆盖安装可直接保留原有数据；升级后首次打开会显示一次免责声明。
+应用包名：`com.bpdiary.app`。从 1.0–1.5 覆盖安装可直接保留原有数据；升级后首次打开会显示一次免责声明。
 
 ## 使用
 
@@ -157,6 +163,7 @@ $env:ANDROID_HOME = "C:\Android\sdk"
 - `app/src/main/java/com/bpdiary/app/BpParser.java`：纯 Java 数值解析（含单元测试）
 - `app/src/main/java/com/bpdiary/app/BpCategory.java`：家庭/诊室分级标准
 - `app/src/main/java/com/bpdiary/app/BackupManager.java`：ZIP 备份与合并恢复
+- `app/src/main/res/drawable/ic_launcher_foreground.xml`、`ic_splash.xml`：白底红色爱心图标
 - `app/src/main/java/com/bpdiary/app/DisclaimerActivity.java`：首次启动免责声明与同意门槛
 - `app/src/main/java/com/bpdiary/app/SuccessSound.java`：识别成功提示音
 - `app/src/main/java/com/bpdiary/app/AppInfo.java`：应用名称、版本与作者署名
